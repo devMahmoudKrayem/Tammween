@@ -1,0 +1,538 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		090B2147108A45517776D59F /* Pods_Tamween.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6649BE0BEA117608D471B4EE /* Pods_Tamween.framework */; };
+		3359B6A62DEFB573000E7CDB /* ImageSlideshow in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B6A52DEFB573000E7CDB /* ImageSlideshow */; };
+		3359B6A82DEFB573000E7CDB /* ImageSlideshow/Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B6A72DEFB573000E7CDB /* ImageSlideshow/Alamofire */; };
+		3359B6AA2DEFB573000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B6A92DEFB573000E7CDB /* ImageSlideshow/Kingfisher */; };
+		3359B6AC2DEFB573000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B6AB2DEFB573000E7CDB /* ImageSlideshow/SDWebImage */; };
+		3359B76E2DEFBB12000E7CDB /* ImageSlideshow in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B76D2DEFBB12000E7CDB /* ImageSlideshow */; };
+		3359B7702DEFBB12000E7CDB /* ImageSlideshow/Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B76F2DEFBB12000E7CDB /* ImageSlideshow/Alamofire */; };
+		3359B7722DEFBB12000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B7712DEFBB12000E7CDB /* ImageSlideshow/Kingfisher */; };
+		3359B7742DEFBB12000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B7732DEFBB12000E7CDB /* ImageSlideshow/SDWebImage */; };
+		3359B7792DEFC1E3000E7CDB /* ImageSlideshow in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B7782DEFC1E3000E7CDB /* ImageSlideshow */; };
+		3359B77B2DEFC1E3000E7CDB /* ImageSlideshow/Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B77A2DEFC1E3000E7CDB /* ImageSlideshow/Alamofire */; };
+		3359B77D2DEFC1E3000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B77C2DEFC1E3000E7CDB /* ImageSlideshow/Kingfisher */; };
+		3359B77F2DEFC1E3000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B77E2DEFC1E3000E7CDB /* ImageSlideshow/SDWebImage */; };
+		3359B7822DEFCAA5000E7CDB /* CHIPageControl in Frameworks */ = {isa = PBXBuildFile; productRef = 3359B7812DEFCAA5000E7CDB /* CHIPageControl */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3359B4DF2DEFAF57000E7CDB /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0193A440E602A83A10B36473 /* Pods-Tamween.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tamween.release.xcconfig"; path = "Target Support Files/Pods-Tamween/Pods-Tamween.release.xcconfig"; sourceTree = "<group>"; };
+		3335B6EC2DE2ED16008F9AF9 /* Tamween.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Tamween.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3359B4DC2DEFAF56000E7CDB /* MediaSlideshow.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = MediaSlideshow.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		33A1B2CD2DE7049600244311 /* IBAnimatable.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = IBAnimatable.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6649BE0BEA117608D471B4EE /* Pods_Tamween.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Tamween.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A681613F756B28EDC39BA671 /* Pods-Tamween.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Tamween.debug.xcconfig"; path = "Target Support Files/Pods-Tamween/Pods-Tamween.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3335B6FE2DE2ED18008F9AF9 /* Exceptions for "Tamween" folder in "Tamween" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3335B6EB2DE2ED16008F9AF9 /* Tamween */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3335B6EE2DE2ED16008F9AF9 /* Tamween */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3335B6FE2DE2ED18008F9AF9 /* Exceptions for "Tamween" folder in "Tamween" target */,
+			);
+			path = Tamween;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3335B6E92DE2ED16008F9AF9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3359B6AC2DEFB573000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */,
+				3359B7792DEFC1E3000E7CDB /* ImageSlideshow in Frameworks */,
+				3359B6A82DEFB573000E7CDB /* ImageSlideshow/Alamofire in Frameworks */,
+				3359B7702DEFBB12000E7CDB /* ImageSlideshow/Alamofire in Frameworks */,
+				3359B7822DEFCAA5000E7CDB /* CHIPageControl in Frameworks */,
+				3359B7742DEFBB12000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */,
+				3359B77B2DEFC1E3000E7CDB /* ImageSlideshow/Alamofire in Frameworks */,
+				3359B6A62DEFB573000E7CDB /* ImageSlideshow in Frameworks */,
+				3359B77D2DEFC1E3000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */,
+				3359B76E2DEFBB12000E7CDB /* ImageSlideshow in Frameworks */,
+				3359B6AA2DEFB573000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */,
+				3359B77F2DEFC1E3000E7CDB /* ImageSlideshow/SDWebImage in Frameworks */,
+				090B2147108A45517776D59F /* Pods_Tamween.framework in Frameworks */,
+				3359B7722DEFBB12000E7CDB /* ImageSlideshow/Kingfisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3335B6E32DE2ED16008F9AF9 = {
+			isa = PBXGroup;
+			children = (
+				3335B6EE2DE2ED16008F9AF9 /* Tamween */,
+				3335B6ED2DE2ED16008F9AF9 /* Products */,
+				F86ACEEAC09CE53730E2E223 /* Pods */,
+				3694EBDD9921601C1266165A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		3335B6ED2DE2ED16008F9AF9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3335B6EC2DE2ED16008F9AF9 /* Tamween.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3694EBDD9921601C1266165A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3359B4DC2DEFAF56000E7CDB /* MediaSlideshow.framework */,
+				33A1B2CD2DE7049600244311 /* IBAnimatable.framework */,
+				6649BE0BEA117608D471B4EE /* Pods_Tamween.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F86ACEEAC09CE53730E2E223 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A681613F756B28EDC39BA671 /* Pods-Tamween.debug.xcconfig */,
+				0193A440E602A83A10B36473 /* Pods-Tamween.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3335B6EB2DE2ED16008F9AF9 /* Tamween */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3335B6FF2DE2ED18008F9AF9 /* Build configuration list for PBXNativeTarget "Tamween" */;
+			buildPhases = (
+				025C90DFD1D2E4BA39F4B77F /* [CP] Check Pods Manifest.lock */,
+				3335B6E82DE2ED16008F9AF9 /* Sources */,
+				3335B6E92DE2ED16008F9AF9 /* Frameworks */,
+				3335B6EA2DE2ED16008F9AF9 /* Resources */,
+				3359B4DF2DEFAF57000E7CDB /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3335B6EE2DE2ED16008F9AF9 /* Tamween */,
+			);
+			name = Tamween;
+			productName = Tamween;
+			productReference = 3335B6EC2DE2ED16008F9AF9 /* Tamween.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3335B6E42DE2ED16008F9AF9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					3335B6EB2DE2ED16008F9AF9 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = 3335B6E72DE2ED16008F9AF9 /* Build configuration list for PBXProject "Tamween" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3335B6E32DE2ED16008F9AF9;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */,
+				3359B7802DEFCAA5000E7CDB /* XCRemoteSwiftPackageReference "CHIPageControl" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3335B6ED2DE2ED16008F9AF9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3335B6EB2DE2ED16008F9AF9 /* Tamween */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3335B6EA2DE2ED16008F9AF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		025C90DFD1D2E4BA39F4B77F /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Tamween-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3335B6E82DE2ED16008F9AF9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3335B7002DE2ED18008F9AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A681613F756B28EDC39BA671 /* Pods-Tamween.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TEK24U79Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tamween/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tamween Palestine";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.development.Tamween;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3335B7012DE2ED18008F9AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0193A440E602A83A10B36473 /* Pods-Tamween.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TEK24U79Q5;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Tamween/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Tamween Palestine";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.food-and-drink";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.development.Tamween;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3335B7022DE2ED18008F9AF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = TEK24U79Q5;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3335B7032DE2ED18008F9AF9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = TEK24U79Q5;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3335B6E72DE2ED16008F9AF9 /* Build configuration list for PBXProject "Tamween" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3335B7022DE2ED18008F9AF9 /* Debug */,
+				3335B7032DE2ED18008F9AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3335B6FF2DE2ED18008F9AF9 /* Build configuration list for PBXNativeTarget "Tamween" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3335B7002DE2ED18008F9AF9 /* Debug */,
+				3335B7012DE2ED18008F9AF9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/zvonicek/ImageSlideshow.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.9.2;
+			};
+		};
+		3359B7802DEFCAA5000E7CDB /* XCRemoteSwiftPackageReference "CHIPageControl" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ChiliLabs/CHIPageControl";
+			requirement = {
+				kind = exactVersion;
+				version = 0.2.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3359B6A52DEFB573000E7CDB /* ImageSlideshow */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */;
+			productName = ImageSlideshow;
+		};
+		3359B6A72DEFB573000E7CDB /* ImageSlideshow/Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */;
+			productName = ImageSlideshow/Alamofire;
+		};
+		3359B6A92DEFB573000E7CDB /* ImageSlideshow/Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */;
+			productName = ImageSlideshow/Kingfisher;
+		};
+		3359B6AB2DEFB573000E7CDB /* ImageSlideshow/SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3359B6A42DEFB573000E7CDB /* XCRemoteSwiftPackageReference "ImageSlideshow" */;
+			productName = ImageSlideshow/SDWebImage;
+		};
+		3359B76D2DEFBB12000E7CDB /* ImageSlideshow */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow;
+		};
+		3359B76F2DEFBB12000E7CDB /* ImageSlideshow/Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/Alamofire;
+		};
+		3359B7712DEFBB12000E7CDB /* ImageSlideshow/Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/Kingfisher;
+		};
+		3359B7732DEFBB12000E7CDB /* ImageSlideshow/SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/SDWebImage;
+		};
+		3359B7782DEFC1E3000E7CDB /* ImageSlideshow */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow;
+		};
+		3359B77A2DEFC1E3000E7CDB /* ImageSlideshow/Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/Alamofire;
+		};
+		3359B77C2DEFC1E3000E7CDB /* ImageSlideshow/Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/Kingfisher;
+		};
+		3359B77E2DEFC1E3000E7CDB /* ImageSlideshow/SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ImageSlideshow/SDWebImage;
+		};
+		3359B7812DEFCAA5000E7CDB /* CHIPageControl */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3359B7802DEFCAA5000E7CDB /* XCRemoteSwiftPackageReference "CHIPageControl" */;
+			productName = CHIPageControl;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3335B6E42DE2ED16008F9AF9 /* Project object */;
+}
